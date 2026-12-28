@@ -1,0 +1,25 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Database and runtime data
+*.sqlite
+*.sqlite-*
+*.db
+n8n_data/
+
+# Backups and archives
+backups/
+*.tar.gz
+*.zip
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# Operating system
+Thumbs.db
+.DS_Store
